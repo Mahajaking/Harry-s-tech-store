@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Harry’s Tech Store – Price List (LKR)</title>
+<style>
+  :root{
+    --bg:#f6f8fb; --ink:#1f2937; --muted:#6b7280; --brand:#0ea5e9; --card:#ffffff;
+    --accent:#10b981; --danger:#ef4444; --shadow:0 6px 18px rgba(0,0,0,.08);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial;
+       color:var(--ink);background:var(--bg)}
+  header{position:sticky;top:0;z-index:50;background:#0f172a;color:#fff;
+         padding:14px 16px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+  header .wrap{max-width:1100px;margin:auto;display:flex;align-items:center;gap:14px}
+  header h1{font-size:18px;margin:0;white-space:nowrap}
+  header .tag{margin-left:auto;font-size:13px;opacity:.9}
+  /* Menu (tabs) */
+  nav{background:#111826}
+  .tabs{max-width:1100px;margin:auto;display:flex;gap:6px;padding:8px;overflow:auto}
+  .tab-btn{appearance:none;border:0;background:#1f2937;color:#fff;padding:10px 14px;
+           border-radius:10px;cursor:pointer;font-weight:600;white-space:nowrap}
+  .tab-btn[aria-selected="true"]{background:var(--brand)}
+  /* Sections grid */
+  .section{display:none;max-width:1100px;margin:18px auto;padding:0 12px}
+  .section.active{display:block}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .card{background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:14px;display:flex;flex-direction:column}
+  .card img{width:100%;height:180px;object-fit:contain;border-radius:12px;background:#fff}
+  .card h3{margin:10px 0 6px;font-size:16px}
+  .spec{font-size:13px;color:var(--muted);line-height:1.45}
+  .price-row{margin-top:8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .old{color:var(--danger);text-decoration:line-through;font-weight:600}
+  .new{color:var(--accent);font-weight:800}
+  .save{font-size:12px;color:#065f46;background:#d1fae5;border-radius:999px;padding:2px 8px}
+  footer{margin-top:24px;background:#0f172a;color:#cbd5e1}
+  .foot-wrap{max-width:1100px;margin:auto;padding:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+  .contact{font-size:14px}
+  .note{font-size:12px;opacity:.8}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>📱 Harry’s Tech Store — LKR</h1>
+    <div class="tag">Today only: <strong>10% OFF</strong> all items</div>
+  </div>
+</header>
+
+<nav>
+  <div class="tabs" role="tablist" aria-label="Categories">
+    <button class="tab-btn" role="tab" aria-selected="true" data-target="phones">Phones</button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-target="watches">Watches</button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-target="earphones">Earphones</button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-target="headphones">Headphones</button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-target="chargers">Chargers</button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-target="powerbanks">Power Banks</button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-target="contact">Contact</button>
+  </div>
+</nav>
+
+<!-- Phones -->
+<section id="phones" class="section active" role="tabpanel">
+  <div class="grid">
+
+    <!-- iPhone 15 (Apple image) -->
+    <article class="card" data-price="250000">
+      <img src="https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-15-hero-202309?wid=700&hei=700&fmt=png-alpha&.v=1692904220544" alt="Apple iPhone 15">
+      <h3>Apple iPhone 15 (128GB)</h3>
+      <p class="spec">6.1&quot; Super Retina XDR • A16 Bionic • USB‑C • 5G</p>
+      <div class="price-row">
+        <span class="old">Rs. 250,000</span>
+        <span class="new"></span>
+        <span class="save"></span>
+      </div>
+    </article>
+
+    <!-- Samsung Galaxy F05 (GSMArena image) -->
+    <article class="card" data-price="80000">
+      <img src="https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-f05-1.jpg" alt="Samsung Galaxy F05">
+      <h3>Samsung Galaxy F05 (64GB)</h3>
+      <p class="spec">6.5&quot; display • 4GB RAM • 5000mAh • Dual SIM</p>
+      <div class="price-row">
+        <span class="old">Rs. 80,000</span>
+        <span class="new"></span>
+        <span class="save"></span>
+      </div>
+    </article>
+
+    <!-- Samsung Galaxy A05 (GSMArena image) -->
+    <article class="card" data-price="85000">
+      <img src="https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-a05-1.jpg" alt="Samsung Galaxy A05">
+      <h3>Samsung Galaxy A05 (128GB)</h3>
+      <p class="spec">6.7&quot; display • 4GB RAM • 5000mAh • 50MP camera</p>
+      <div class="price-row">
+        <span class="old">Rs. 85,000</span>
+        <span class="new"></span>
+        <span class="save"></span>
+      </div>
+    </article>
+
+    <!-- Google Pixel 7a (Google image) -->
+    <article class="card" data-price="165000">
+      <img src="https://store.google.com/product/images/phone/pixel_7a_colors_charcoal_front_back.png" alt="Google Pixel 7a">
+      <h3>Google Pixel 7a (128GB)</h3>
+      <p class="spec">6.1&quot; OLED • Tensor G2 • 8GB RAM • 5G</p>
+      <div class="price-row">
+        <span class="old">Rs. 165,000</span>
+        <span class="new"></span>
+        <span class="save"></span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- Watches -->
+<section id="watches" class="section" role="tabpanel">
+  <div class="grid">
+
+    <!-- Apple Watch SE (Apple image) -->
+    <article class="card" data-price="120000">
+      <img src="https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/watch-se-2022-44-aluminum-silver-nc-se_VW_PF+watch-face-44-nike?wid=700&hei=700&fmt=png-alpha&.v=1660780009571" alt="Apple Watch SE (44mm)">
+      <h3>Apple Watch SE (44mm)</h3>
+      <p class="spec">Retina display • GPS • Swim‑proof • Crash Detection</p>
+      <div class="price-row">
+        <span class="old">Rs. 120,000</span>
+        <span class="new"></span>
+        <span class="save"></span>
+      </div>
+    </article>
+
+    <!-- Samsung Galaxy Watch6 (Samsung marketing image via Amazon) -->
+    <article class="card" data-price="110000">
+      <img src="https://m.media-amazon.com/images/I/71P9o5ip5dL._AC_SL1500_.jpg" alt="Samsung Galaxy Watch6">
+      <h3>Samsung Galaxy Watch6 (40mm)</h3>
+      <p class="spec">AMOLED • GPS • Sleep tracking • ECG</p>
+      <div class="price-row">
+        <span class="old">Rs. 110,000</span>
+        <span class="new"></span>
+        <span class="save"></span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- Earphones -->
+<section id="earphones" class="section" role="tabpanel">
+  <div class="grid">
+
+    <!-- AirPods Pro 2 (Apple image) -->
+    <article class="card" data-price="95000">
+      <img src="https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/airpods-pro-2-hero-select-202409?wid=700&hei=700&fmt=png-alpha&.v=1725483175105" alt="Apple AirPods Pro (2nd Gen)">
+      <h3>Apple AirPods Pro (2nd Gen)</h3>
+      <p class="spec">ANC • Transparency • MagSafe case</p>
+      <div class="price-row">
+        <span class="old">Rs. 95,000</span>
+        <span class="new"></span>
+        <span class="save"></span>
+      </div>
+    </article>
+
+    <!-- Galaxy Buds2 Pro (Samsung image via Amazon) -->
+    <article class="card" data-price="68000">
+      <img src="https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SL1500_.jpg" alt="Samsung Galaxy Buds2 Pro">
+      <h3>Samsung Galaxy Buds2 Pro</h3>
+      <p class="spec">ANC • 24‑bit Hi‑Fi • Bluetooth 5.3</p>
+      <div class="price-row">
+        <span class="old">Rs. 68,000</span>
+        <span class="new"></span>
+        <span class="save"></span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- Headphones -->
+<section id="headphones" class="section" role="tabpanel">
+  <div class="grid">
+
+    <!-- Sony WH‑1000XM5 (Sony image via Amazon) -->
+    <article class="card" data-price="185000">
+      <img src="https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg" alt="Sony WH-1000XM5">
+      <h3>Sony WH‑1000XM5</h3>
+      <p class="spec">Industry‑leading ANC • 30h battery • USB‑C</p>
+      <div class="price-row">
+        <span class="old">Rs. 185,000</span>
+        <span class="new"></span>
+        <span class="save"></span>
+      </div>
+    </article>
+
+    <!-- Bose QC45 (Bose image via Amazon) -->
+    <article class="card" data-price="165000">
+      <img src="https://m.media-amazon.com/images/I/61D4Z3yKPAL._AC_SL1500_.jpg" alt="Bose QuietComfort 45">
+      <h3>Bose QuietComfort 45</h3>
+      <p class="spec">Iconic comfort • ANC • 24h battery</p>
+      <div class="price-row">
+        <span class="old">Rs. 165,000</span>
+        <span class="new"></span>
+        <span class="save"></span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- Chargers -->
+<section id="chargers" class="section" role="tabpanel">
+  <div class="grid">
+
+    <!-- Anker 20W (Anker image via Amazon) -->
+    <article class="card" data-price="5000">
+      <img src="https://m.media-amazon.com/images/I/61wV42K6ufL._AC_SL1500_.jpg" alt="Anker 20W USB‑C Charger">
+      <h3>Anker 20W USB‑C Charger</h3>
+      <p class="spec">PD fast charging • Compact • USB‑C</p>
+      <div class="price-row">
+        <span class="old">Rs. 5,000</span>
+        <span class="new"></span>
+        <span class="save"></span>
+      </div>
+    </article>
+
+    <!-- UGREEN 30W (UGREEN image via Amazon) -->
+    <article class="card" data-price="6500">
+      <img src="https://m.media-amazon.com/images/I/61+2q5K7dQL._AC_SL1500_.jpg" alt="UGREEN 30W USB‑C Charger">
+      <h3>UGREEN 30W USB‑C Charger</h3>
+      <p class="spec">PD/QC • GaN • USB‑C</p>
+      <div class="price-row">
+        <span class="old">Rs. 6,500</span>
+        <span class="new"></span>
+        <span class="save"></span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- Power Banks -->
+<section id="powerbanks" class="section" role="tabpanel">
+  <div class="grid">
+
+    <!-- Xiaomi 20,000 mAh (Xiaomi image via Amazon) -->
+    <article class="card" data-price="12000">
+      <img src="https://m.media-amazon.com/images/I/71dIWmErnOL._AC_SL1500_.jpg" alt="Xiaomi 20,000 mAh Power Bank">
+      <h3>Xiaomi 20,000 mAh</h3>
+      <p class="spec">18W fast charge • Dual USB‑A • USB‑C</p>
+      <div class="price-row">
+        <span class="old">Rs. 12,000</span>
+        <span class="new"></span>
+        <span class="save"></span>
+      </div>
+    </article>
+
+    <!-- Anker PowerCore (Anker image via Amazon) -->
+    <article class="card" data-price="14500">
+      <img src="https://m.media-amazon.com/images/I/71Gd3M+u-HL._AC_SL1500_.jpg" alt="Anker PowerCore 20000">
+      <h3>Anker PowerCore 20,000</h3>
+      <p class="spec">High‑capacity • PowerIQ • Multi‑port</p>
+      <div class="price-row">
+        <span class="old">Rs. 14,500</span>
+        <span class="new"></span>
+        <span class="save"></span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section" role="tabpanel">
+  <div class="grid">
+    <article class="card" style="grid-column:1/-1;text-align:center">
+      <h3>Contact Harry’s Tech Store</h3>
+      <p class="spec" style="font-size:15px">
+        📍 Colombo, Sri Lanka<br>
+        📞 <strong>0777447971</strong><br>
+        ⏰ Open daily: 9:00–19:00
+      </p>
+      <p class="note">Prices shown are examples. 10% discount is applied automatically below.</p>
+    </article>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-wrap">
+    <div class="contact">📞 Hotline: <strong>0777447971</strong></div>
+    <div class="note">© 2025 Harry’s Tech Store — All images are from official/retail product pages.</div>
+  </div>
+</footer>
+
+<script>
+  // Tab behavior (no page scroll to switch categories)
+  const buttons = document.querySelectorAll('.tab-btn');
+  const sections = document.querySelectorAll('.section');
+  buttons.forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      buttons.forEach(b=>b.setAttribute('aria-selected','false'));
+      btn.setAttribute('aria-selected','true');
+      const id = btn.dataset.target;
+      sections.forEach(s=>s.classList.toggle('active', s.id===id));
+    });
+  });
+
+  // Format number as LKR with commas
+  const fmt = n => 'Rs. ' + n.toLocaleString('en-LK');
+
+  // Auto-calc and show 10% discount for every card using data-price
+  document.querySelectorAll('.card[data-price]').forEach(card=>{
+    const base = Number(card.getAttribute('data-price')) || 0;
+    const discounted = Math.round(base * 0.90);
+    const save = base - discounted;
+
+    const newEl = card.querySelector('.new');
+    const saveEl = card.querySelector('.save');
+
+    if(newEl) newEl.textContent = fmt(discounted);
+    if(saveEl) saveEl.textContent = `Save ${fmt(save)}`;
+  });
+</script>
+
+</body>
+</html>
